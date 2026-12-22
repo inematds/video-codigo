@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "tkT2I6nrMAk",
+   "titulo": "Vídeo feito 100% com código: conheça o kit aberto video-codigo",
+   "data": "2026-11-06",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "Ln1HCqzgVr8",
+   "titulo": "Este vídeo não tem câmera: cada quadro foi escrito em código #Shorts",
+   "data": "2026-11-06",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
