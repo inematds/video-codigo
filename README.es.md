@@ -34,6 +34,35 @@ Guía completa (landing + paso a paso + ejemplos): **https://inematds.github.io/
 - **Prueba antes del render completo** y revisión del MP4 con hojas de fotogramas (`scripts/inspect-video.py`).
 - **Tema INEMA listo:** `assets/inema/` (colores, fuentes locales, subtítulos con contorno).
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Necesitas acceso a Claude Code o a Codex, y crear el vídeo gasta el límite de tu plan: consulta el precio en el sitio oficial. La voz, la música y el MP4 se generan en tu computadora, sin cobro por uso. La voz requiere una GPU NVIDIA.
+
+- **🧠 IA:** Lee tu material, propone la dirección, escribe el guion y el código de las escenas y revisa el resultado. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** La voz, la verificación del habla, la música, la prueba de lectura y el MP4 se ejecutan en tu computadora. No gastan el límite del plan.
+
+## Qué incluye el kit
+
+Este kit te ayuda a transformar una idea, un producto o un proyecto en vídeo sin cámara ni editor, con voz o solo con música, en horizontal y en vertical. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Guía de trabajo de la IA (en portugués)](SKILL.md)**: orienta a la IA desde el pedido hasta la entrega: hace tres preguntas, propone la dirección, prueba un fragmento y revisa el vídeo.
+- **[Generador del vídeo](scripts/render-video.mjs)**: convierte la página animada en MP4 o en imagen de prueba, en el tamaño que elijas.
+- **[Voz en tu computadora](scripts/voz.py)**: genera la narración con voz clonada, escucha cada frase, rehace la que no coincide y marca el tiempo de cada palabra.
+- **[Imagen ligada a la palabra](assets/voz-sync)**: une cada imagen al instante en que se pronuncia la palabra, usando los tiempos medidos en la narración.
+- **[Música y mezcla](scripts/mezcla.py)**: crea música original, ajusta los golpes de ritmo a los cambios de escena y baja el sonido cuando hay voz.
+- **[Verificación del tiempo de lectura](scripts/checar-leitura.mjs)**: mide cuánto tiempo permanece cada texto en pantalla y señala los que desaparecen antes de que se puedan leer.
+- **[Plan para vídeo de persona hablando](scripts/broll-plano.py)**: sugiere, frase por frase, cuándo mostrar el rostro, un dibujo o un gráfico, y arma el proyecto para que lo revises.
+- **[Hojas de revisión](scripts/inspect-video.py)**: comprueba que el archivo del vídeo se abra completo y reúne fotogramas en hojas para que tú o la IA los revisen.
+
+**Lo que viene incluido**
+
+- **[Prompts listos](references/prompts)**: trae pedidos cortos para copiar, una plantilla de película para completar y dos ejemplos completos con productos ficticios.
+- **[Fichas de dirección](references)**: explica cómo decidir el tema, el estilo visual, el movimiento, el sonido, la voz y la revisión de cada vídeo.
+- **[Estilo visual INEMA y bases de escena](assets)**: reúne colores, fuentes y plantillas simples de escena para empezar un vídeo sin partir de cero.
+- **[Ejemplos abiertos](exemplos)**: muestra una película de producto, un explicativo narrado, un lanzamiento con música y un plan para persona hablando.
+
 ## El proceso, de principio a fin
 
 Quién lo hace: 🧠 sesión contigo · ⚙️ script · 🤖 agente (Claude Code siguiendo el `SKILL.md`). En los comandos, `P` es la carpeta del video (p. ej., `~/videos/trabalho/2026-11-06-meuapp`) y `scripts/` es la del kit (ejecuta desde `~/projetos/video-codigo` o usa la ruta completa).

@@ -99,7 +99,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -140,7 +140,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>video-codigo is a skill (a package of instructions and scripts) for Claude Code and Codex, Anthropic's and OpenAI's coding agents, that makes videos without a camera or editing software: every frame is written in code (HTML, Canvas, or SVG) and becomes an MP4. It’s for anyone who wants to show a product, project, or idea on video—a launch, ad, explainer, or lesson. If the video has narration, the voice is generated on your computer at no extra cost, and each image appears the moment its word is spoken. To use it, you need Node, Python, and FFmpeg; for voice, you need inemavox with an NVIDIA GPU (without it, the video has music only).</p>
 </div></section><section id="video" data-gv-secao><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Videos</p><h2>See the project on video</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -179,6 +179,58 @@
     <div class="card"><h3>2 · The voice</h3><p>Chatterbox speaks each sentence using your cloned voice; Whisper listens, checks, and timestamps each word. Any sentence that comes out wrong is generated again.</p></div>
     <div class="card"><h3>3 · The render</h3><p>A headless browser opens the page, requests the frame for each instant (<code>window.seek(t)</code>), and FFmpeg combines everything with the audio. No network required: fonts and images stay in the project.</p></div>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free. You need access to Claude Code or Codex, and creating the video uses up your plan's limit: check the price on the official website. Voice, music, and the MP4 are made on your computer, with no usage fees. Voice requires an NVIDIA GPU.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Reads your material, proposes the direction, writes the script and the code for the scenes, and reviews the result. This uses up your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Voice, speech checking, the soundtrack, the reading test, and the MP4 run on your computer. They don't use your plan's limit.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Install the skill and set up your computer</td><td data-l="Who does it">⚙️ installer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Share your idea and approve the video proposal</td><td data-l="Who does it">🧠 AI with you</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Write the script and the code for the scenes</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Generate the voice and check each sentence (optional)</td><td data-l="Who does it">⚙️ program with local AI</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">set in the code</td></tr>
+<tr><td data-l="Step">Build the soundtrack and mix the audio</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Check that there's enough time to read the text</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Turn the scenes into an MP4</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Look at the video samples and ask for changes</td><td data-l="Who does it">🧠 AI with you</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+</table></div>
+<p class="cu-n">Long videos and many rounds of changes use more of your plan's limit; the kit doesn't measure how much each video consumes.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you turn an idea, a product, or a project into a video without a camera or editing software, with voice or music only, in horizontal and vertical formats. You get everything in the list below. Everything lives in a folder on your computer; Claude Code or Codex, which you already need to have, uses each piece when you ask for the video.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>AI workflow guide (in Portuguese)</strong><span>guides the AI from request to delivery: it asks three questions, proposes the direction, tests a segment, and reviews the video.</span></div></li>
+<li><div><strong>Video generator</strong><span>turns the animated page into an MP4 or a proof image, in the size you choose.</span></div></li>
+<li><div><strong>Voice on your computer</strong><span>generates the narration with a cloned voice, listens to each sentence, redoes any that don't match, and marks the timing of each word.</span></div></li>
+<li><div><strong>Image tied to the word</strong><span>links each image to the moment its word is spoken, using the timings measured in the narration.</span></div></li>
+<li><div><strong>Music and mixing</strong><span>creates original music, lines up the beats with the scene changes, and keeps the sound low when there is voice.</span></div></li>
+<li><div><strong>Reading time check</strong><span>measures how long each piece of text stays on screen and flags the ones that disappear before you can read them.</span></div></li>
+<li><div><strong>Plan for talking-head video</strong><span>suggests, sentence by sentence, when to show the face, a drawing, or a chart, and sets up the project for you to review.</span></div></li>
+<li><div><strong>Review sheets</strong><span>checks that the video file opens all the way through and gathers frames into sheets for you or the AI to look at.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Ready-made prompts</strong><span>includes short requests to copy, a film template to fill in, and two complete examples with fictional products.</span></div></li>
+<li><div><strong>Direction sheets</strong><span>explains how to decide the theme, the look, the motion, the sound, the voice, and the review of each video.</span></div></li>
+<li><div><strong>INEMA look and scene bases</strong><span>brings together colors, fonts, and simple scene templates so you can start a video without starting from scratch.</span></div></li>
+<li><div><strong>Open examples</strong><span>shows a product film, a narrated explainer, a launch with music, and a plan for a talking-head video.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

@@ -30,6 +30,35 @@ Complete guide (landing page + walkthrough + examples): **https://inematds.githu
 - **Proof before the full render** and MP4 review with frame sheets (`scripts/inspect-video.py`).
 - **INEMA theme ready to use:** `assets/inema/` (colors, local fonts, outlined captions).
 
+## How much it costs
+
+The guide and the kit are free. You need access to Claude Code or Codex, and creating the video uses up your plan's limit: check the price on the official website. Voice, music, and the MP4 are made on your computer, with no usage fees. Voice requires an NVIDIA GPU.
+
+- **🧠 AI:** Reads your material, proposes the direction, writes the script and the code for the scenes, and reviews the result. This uses up your plan's limit.
+- **⚙️ Software, no AI:** Voice, speech checking, the soundtrack, the reading test, and the MP4 run on your computer. They don't use your plan's limit.
+
+## What’s in the kit
+
+This kit helps you turn an idea, a product, or a project into a video without a camera or editing software, with voice or music only, in horizontal and vertical formats. Here’s what you get:
+
+**The main pieces**
+
+- **[AI workflow guide (in Portuguese)](SKILL.md)**: guides the AI from request to delivery: it asks three questions, proposes the direction, tests a segment, and reviews the video.
+- **[Video generator](scripts/render-video.mjs)**: turns the animated page into an MP4 or a proof image, in the size you choose.
+- **[Voice on your computer](scripts/voz.py)**: generates the narration with a cloned voice, listens to each sentence, redoes any that don't match, and marks the timing of each word.
+- **[Image tied to the word](assets/voz-sync)**: links each image to the moment its word is spoken, using the timings measured in the narration.
+- **[Music and mixing](scripts/mezcla.py)**: creates original music, lines up the beats with the scene changes, and keeps the sound low when there is voice.
+- **[Reading time check](scripts/checar-leitura.mjs)**: measures how long each piece of text stays on screen and flags the ones that disappear before you can read them.
+- **[Plan for talking-head video](scripts/broll-plano.py)**: suggests, sentence by sentence, when to show the face, a drawing, or a chart, and sets up the project for you to review.
+- **[Review sheets](scripts/inspect-video.py)**: checks that the video file opens all the way through and gathers frames into sheets for you or the AI to look at.
+
+**What comes with it**
+
+- **[Ready-made prompts](references/prompts)**: includes short requests to copy, a film template to fill in, and two complete examples with fictional products.
+- **[Direction sheets](references)**: explains how to decide the theme, the look, the motion, the sound, the voice, and the review of each video.
+- **[INEMA look and scene bases](assets)**: brings together colors, fonts, and simple scene templates so you can start a video without starting from scratch.
+- **[Open examples](exemplos)**: shows a product film, a narrated explainer, a launch with music, and a plan for a talking-head video.
+
 ## The Process, from Start to Finish
 
 Who does what: 🧠 session with you · ⚙️ script · 🤖 agent (Claude Code following the `SKILL.md`). In the commands, `P` is the video folder (e.g., `~/videos/trabalho/2026-11-06-meuapp`) and `scripts/` is the kit folder (run from inside `~/projetos/video-codigo` or use the full path).
